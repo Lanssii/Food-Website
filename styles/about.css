@@ -7,7 +7,7 @@
 .video-section {
   display: flex;
   align-items: center;
-  background-image: url("../images/video.png");
+  background-image: url("../images/video.webp");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;

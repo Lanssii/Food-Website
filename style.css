@@ -42,7 +42,7 @@ button {
 
 /* ====== HERO ====== */
 .hero {
-  background-image: url("images/intro.png");
+  background-image: url("images/intro.webp");
   background-size: cover;
   background-position: bottom;
   background-repeat: no-repeat;

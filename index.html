@@ -6,6 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Bistro Bliss</title>
 
+    <link
+      rel="preload"
+      as="image"
+      href="images/intro.webp"
+      fetchpriority="high"
+    />
+
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="images/japanese-food.png" />
 
@@ -66,11 +73,22 @@
           >
           <div class="header-nav-container">
             <nav class="header-nav">
-              <a data-i18n="common.nav.home" href="index.html" class="header-nav-active">Home</a>
-              <a data-i18n="common.nav.about" href="../pages/about.html">About</a>
+              <a
+                data-i18n="common.nav.home"
+                href="index.html"
+                class="header-nav-active"
+                >Home</a
+              >
+              <a data-i18n="common.nav.about" href="../pages/about.html"
+                >About</a
+              >
               <a data-i18n="common.nav.menu" href="../pages/menu.html">Menu</a>
-              <a data-i18n="common.nav.pages" href="../pages/blog.html">Pages</a>
-              <a data-i18n="common.nav.contact" href="../pages/contact.html">Contact</a>
+              <a data-i18n="common.nav.pages" href="../pages/blog.html"
+                >Pages</a
+              >
+              <a data-i18n="common.nav.contact" href="../pages/contact.html"
+                >Contact</a
+              >
             </nav>
           </div>
         </div>
@@ -150,7 +168,8 @@
           </svg>
 
           <div class="lang" id="lang">
-            <button data-i18n-aria-label="common.lang.change"
+            <button
+              data-i18n-aria-label="common.lang.change"
               class="lang-btn"
               id="langBtn"
               type="button"
@@ -167,7 +186,12 @@
               </svg>
             </button>
 
-            <ul data-i18n-aria-label="common.lang.list" class="lang-menu" role="listbox" aria-label="Languages">
+            <ul
+              data-i18n-aria-label="common.lang.list"
+              class="lang-menu"
+              role="listbox"
+              aria-label="Languages"
+            >
               <li role="none">
                 <button
                   class="lang-option"
@@ -216,17 +240,23 @@
       <section class="hero">
         <div class="hero-overlay">
           <div class="hero-content container">
-            <h1 data-i18n-html="home.hero.title">Best food for <br />your taste</h1>
+            <h1 data-i18n-html="home.hero.title">
+              Best food for <br />your taste
+            </h1>
             <p data-i18n-html="home.hero.subtitle">
               Discover delectable cuisine and unforgettable moments <br />
               in our welcoming, culinary haven.
             </p>
             <div class="hero-buttons">
               <a href="../pages/booking.html">
-                <button data-i18n="common.bookTable" class="hero-btn-book">Book A Table</button>
+                <button data-i18n="common.bookTable" class="hero-btn-book">
+                  Book A Table
+                </button>
               </a>
               <a href="../pages/menu.html">
-                <button data-i18n="common.exploreMenu" class="hero-btn-explore">Explore Menu</button></a
+                <button data-i18n="common.exploreMenu" class="hero-btn-explore">
+                  Explore Menu
+                </button></a
               >
             </div>
           </div>
@@ -240,28 +270,50 @@
             <div class="menu-card">
               <img src="images/breakfast-icon.png" alt="breakfast-icon" />
               <h3 data-i18n="common.categories.breakfast">Breakfast</h3>
-              <p data-i18n="home.browseMenu.cardText">In the new era of technology we look in the future...</p>
-              <a data-i18n="common.exploreMenu" href="../pages/menu.html?category=Breakfast">Explore Menu</a>
+              <p data-i18n="home.browseMenu.cardText">
+                In the new era of technology we look in the future...
+              </p>
+              <a
+                data-i18n="common.exploreMenu"
+                href="../pages/menu.html?category=Breakfast"
+                >Explore Menu</a
+              >
             </div>
             <div class="menu-card">
               <img src="images/dishes-icon.png" alt="dishes-icon" />
               <h3 data-i18n="common.categories.mainDishes">Main Dishes</h3>
-              <p data-i18n="home.browseMenu.cardText">In the new era of technology we look in the future...</p>
-              <a data-i18n="common.exploreMenu" href="../pages/menu.html?category=Main%20Dishes"
+              <p data-i18n="home.browseMenu.cardText">
+                In the new era of technology we look in the future...
+              </p>
+              <a
+                data-i18n="common.exploreMenu"
+                href="../pages/menu.html?category=Main%20Dishes"
                 >Explore Menu</a
               >
             </div>
             <div class="menu-card">
               <img src="images/drinks-icon.png" alt="drinks-icon" />
               <h3 data-i18n="common.categories.drinks">Drinks</h3>
-              <p data-i18n="home.browseMenu.cardText">In the new era of technology we look in the future...</p>
-              <a data-i18n="common.exploreMenu" href="../pages/menu.html?category=Drinks">Explore Menu</a>
+              <p data-i18n="home.browseMenu.cardText">
+                In the new era of technology we look in the future...
+              </p>
+              <a
+                data-i18n="common.exploreMenu"
+                href="../pages/menu.html?category=Drinks"
+                >Explore Menu</a
+              >
             </div>
             <div class="menu-card">
               <img src="images/desserts-icon.png" alt="desserts-icon" />
               <h3 data-i18n="common.categories.desserts">Desserts</h3>
-              <p data-i18n="home.browseMenu.cardText">In the new era of technology we look in the future...</p>
-              <a data-i18n="common.exploreMenu" href="../pages/menu.html?category=Desserts">Explore Menu</a>
+              <p data-i18n="home.browseMenu.cardText">
+                In the new era of technology we look in the future...
+              </p>
+              <a
+                data-i18n="common.exploreMenu"
+                href="../pages/menu.html?category=Desserts"
+                >Explore Menu</a
+              >
             </div>
           </div>
         </div>
@@ -297,7 +349,9 @@
             </div>
           </div>
           <div class="contact-information">
-            <h1 data-i18n="common.story.title">We provide healthy food for your family.</h1>
+            <h1 data-i18n="common.story.title">
+              We provide healthy food for your family.
+            </h1>
             <p data-i18n="common.story.p1" class="first-info">
               Our story began with a vision to create a unique dining experience
               that merges fine dining, exceptional service, and a vibrant
@@ -311,7 +365,9 @@
               event.
             </p>
             <a href="../pages/blog.html">
-              <button data-i18n="common.story.more" class="more-about-btn">More About Us</button>
+              <button data-i18n="common.story.more" class="more-about-btn">
+                More About Us
+              </button>
             </a>
           </div>
         </div>
@@ -319,7 +375,9 @@
       <!-- SERVICE -->
       <section class="service-section">
         <div class="service container">
-          <h1 data-i18n="home.services.title">We also offer unique services for your events</h1>
+          <h1 data-i18n="home.services.title">
+            We also offer unique services for your events
+          </h1>
           <div class="service-grid">
             <div class="service-card">
               <div class="image-container">
@@ -381,7 +439,9 @@
             </div>
           </div>
           <div class="delivery-info">
-            <h1 data-i18n="home.delivery.title">Fastest Food Delivery in City</h1>
+            <h1 data-i18n="home.delivery.title">
+              Fastest Food Delivery in City
+            </h1>
             <p data-i18n="home.delivery.text" class="designer-information">
               Our visual designer lets you quickly and of drag a down your way
               to customapps for both keep desktop.
@@ -389,7 +449,9 @@
             <div class="delivery-information">
               <div class="delivery-time">
                 <img src="images/delivery-time-icon.png" alt="delivery-icon" />
-                <p data-i18n="home.delivery.item1">Delivery within 30 minutes</p>
+                <p data-i18n="home.delivery.item1">
+                  Delivery within 30 minutes
+                </p>
               </div>
               <div class="delivery-offer">
                 <img src="images/delivery-offer-icon.png" alt="delivery-icon" />
@@ -422,7 +484,12 @@
           <div class="intro-and-button">
             <h1 data-i18n="common.blogTitle">Our Blog &#x26; Articles</h1>
             <a href="../pages/blog.html">
-              <button data-i18n="home.readAllArticles" class="read-articles-btn">Read All Articles</button></a
+              <button
+                data-i18n="home.readAllArticles"
+                class="read-articles-btn"
+              >
+                Read All Articles
+              </button></a
             >
           </div>
           <div class="blog-cards-container">
@@ -461,7 +528,9 @@
                 </div>
                 <div class="small-blog-info">
                   <p data-i18n="common.articleDate">January 3, 2023</p>
-                  <h4 data-i18n="blog.articles.chickenTenders">How to prepare delicious chicken tenders</h4>
+                  <h4 data-i18n="blog.articles.chickenTenders">
+                    How to prepare delicious chicken tenders
+                  </h4>
                 </div>
               </div>
               <div class="blog-card">
@@ -470,7 +539,9 @@
                 </div>
                 <div class="small-blog-info">
                   <p data-i18n="common.articleDate">January 3, 2023</p>
-                  <h4 data-i18n="blog.articles.cheesecake">7 delicious cheesecake recipes you can prepare</h4>
+                  <h4 data-i18n="blog.articles.cheesecake">
+                    7 delicious cheesecake recipes you can prepare
+                  </h4>
                 </div>
               </div>
               <div class="blog-card">
@@ -479,7 +550,9 @@
                 </div>
                 <div class="small-blog-info">
                   <p data-i18n="common.articleDate">January 3, 2023</p>
-                  <h4 data-i18n="blog.articles.pizzaPlaces">5 great pizza restaurants you should visit this city</h4>
+                  <h4 data-i18n="blog.articles.pizzaPlaces">
+                    5 great pizza restaurants you should visit this city
+                  </h4>
                 </div>
               </div>
             </div>
@@ -511,24 +584,58 @@
             <h3 data-i18n="common.nav.pages">Pages</h3>
             <ul>
               <li><a data-i18n="common.nav.home" href="index.html">Home</a></li>
-              <li><a data-i18n="common.nav.about" href="../pages/about.html">About</a></li>
-              <li><a data-i18n="common.nav.menu" href="../pages/menu.html">Menu</a></li>
+              <li>
+                <a data-i18n="common.nav.about" href="../pages/about.html"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a data-i18n="common.nav.menu" href="../pages/menu.html"
+                  >Menu</a
+                >
+              </li>
               <li><a data-i18n="common.footer.pricing" href="#">Pricing</a></li>
-              <li><a data-i18n="common.footer.blog" href="../pages/blog.html">Blog</a></li>
-              <li><a data-i18n="common.nav.contact" href="../pages/contact.html">Contact</a></li>
-              <li><a data-i18n="common.footer.delivery" href="#">Delivery</a></li>
+              <li>
+                <a data-i18n="common.footer.blog" href="../pages/blog.html"
+                  >Blog</a
+                >
+              </li>
+              <li>
+                <a data-i18n="common.nav.contact" href="../pages/contact.html"
+                  >Contact</a
+                >
+              </li>
+              <li>
+                <a data-i18n="common.footer.delivery" href="#">Delivery</a>
+              </li>
             </ul>
           </section>
           <section>
             <h3 data-i18n="common.footer.utilityPages">Utility Pages</h3>
             <ul>
-              <li><a data-i18n="common.footer.startHere" href="#">Start Here</a></li>
-              <li><a data-i18n="common.footer.styleguide" href="#">Styleguide</a></li>
-              <li><a data-i18n="common.footer.passwordProtected" href="#">Password Protected</a></li>
-              <li><a data-i18n="common.footer.notFound" href="#">404 Not Found</a></li>
-              <li><a data-i18n="common.footer.licenses" href="#">Licenses</a></li>
-              <li><a data-i18n="common.footer.changelog" href="#">Changelog</a></li>
-              <li><a data-i18n="common.footer.viewMore" href="#">View More</a></li>
+              <li>
+                <a data-i18n="common.footer.startHere" href="#">Start Here</a>
+              </li>
+              <li>
+                <a data-i18n="common.footer.styleguide" href="#">Styleguide</a>
+              </li>
+              <li>
+                <a data-i18n="common.footer.passwordProtected" href="#"
+                  >Password Protected</a
+                >
+              </li>
+              <li>
+                <a data-i18n="common.footer.notFound" href="#">404 Not Found</a>
+              </li>
+              <li>
+                <a data-i18n="common.footer.licenses" href="#">Licenses</a>
+              </li>
+              <li>
+                <a data-i18n="common.footer.changelog" href="#">Changelog</a>
+              </li>
+              <li>
+                <a data-i18n="common.footer.viewMore" href="#">View More</a>
+              </li>
             </ul>
           </section>
         </nav>
@@ -551,7 +658,9 @@
         </section>
       </div>
       <div class="footer-bottom">
-        <p data-i18n="common.footer.copyright">&copy; 2026 Lana Shotashvili. All rights reserved.</p>
+        <p data-i18n="common.footer.copyright">
+          &copy; 2026 Lana Shotashvili. All rights reserved.
+        </p>
       </div>
     </footer>
     <!-- Cookie Notification Banner -->
@@ -560,8 +669,12 @@
         We use cookies to improve your experience. By clicking "Accept", you
         agree to our storage of cookies.
       </p>
-      <button data-i18n="common.cookie.accept" id="accept-cookies">Accept</button>
-      <button data-i18n="common.cookie.reject" id="reject-cookies">Reject</button>
+      <button data-i18n="common.cookie.accept" id="accept-cookies">
+        Accept
+      </button>
+      <button data-i18n="common.cookie.reject" id="reject-cookies">
+        Reject
+      </button>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/i18next@23.16.8/dist/umd/i18next.min.js"></script>

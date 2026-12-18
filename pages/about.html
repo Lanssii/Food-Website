@@ -6,6 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Bistro Bliss</title>
 
+    <link
+      rel="preload"
+      as="image"
+      href="../images/contact-about.webp"
+      fetchpriority="high"
+    />
+
     <!-- Favicon -->
     <link rel="icon" type="image/png" href="../images/japanese-food.png" />
 
@@ -70,10 +77,19 @@
           <div class="header-nav-container">
             <nav class="header-nav">
               <a data-i18n="common.nav.home" href="../index.html">Home</a>
-              <a data-i18n="common.nav.about" href="../pages/about.html" class="header-nav-active">About</a>
+              <a
+                data-i18n="common.nav.about"
+                href="../pages/about.html"
+                class="header-nav-active"
+                >About</a
+              >
               <a data-i18n="common.nav.menu" href="../pages/menu.html">Menu</a>
-              <a data-i18n="common.nav.pages" href="../pages/blog.html">Pages</a>
-              <a data-i18n="common.nav.contact" href="../pages/contact.html">Contact</a>
+              <a data-i18n="common.nav.pages" href="../pages/blog.html"
+                >Pages</a
+              >
+              <a data-i18n="common.nav.contact" href="../pages/contact.html"
+                >Contact</a
+              >
             </nav>
           </div>
         </div>
@@ -153,7 +169,8 @@
           </svg>
 
           <div class="lang" id="lang">
-            <button data-i18n-aria-label="common.lang.change"
+            <button
+              data-i18n-aria-label="common.lang.change"
               class="lang-btn"
               id="langBtn"
               type="button"
@@ -170,7 +187,12 @@
               </svg>
             </button>
 
-            <ul data-i18n-aria-label="common.lang.list" class="lang-menu" role="listbox" aria-label="Languages">
+            <ul
+              data-i18n-aria-label="common.lang.list"
+              class="lang-menu"
+              role="listbox"
+              aria-label="Languages"
+            >
               <li role="none">
                 <button
                   class="lang-option"
@@ -220,7 +242,13 @@
         <div class="contact container">
           <div class="image-and-contact">
             <div class="image-container">
-              <img src="../images/contact-about.png" alt="food-contact" />
+              <img
+                src="../images/contact-about.webp"
+                alt="food-contact"
+                width="1000"
+                height="1500"
+                fetchpriority="high"
+              />
             </div>
             <div class="contacts">
               <div class="contacts-info">
@@ -252,7 +280,9 @@
             </div>
           </div>
           <div class="contact-information">
-            <h1 data-i18n="common.story.title">We provide healthy food for your family.</h1>
+            <h1 data-i18n="common.story.title">
+              We provide healthy food for your family.
+            </h1>
             <p data-i18n="common.story.p1" class="first-info">
               Our story began with a vision to create a unique dining experience
               that merges fine dining, exceptional service, and a vibrant
@@ -266,7 +296,9 @@
               event.
             </p>
             <a href="../pages/blog.html">
-              <button data-i18n="common.story.more" class="more-about-btn">More About Us</button>
+              <button data-i18n="common.story.more" class="more-about-btn">
+                More About Us
+              </button>
             </a>
           </div>
         </div>
@@ -278,7 +310,9 @@
             <button class="video-btn">
               <img src="../images/video-play.png" alt="video-play" />
             </button>
-            <h1 data-i18n="about.video.title">Feel the authentic &#x26; original taste from us</h1>
+            <h1 data-i18n="about.video.title">
+              Feel the authentic &#x26; original taste from us
+            </h1>
           </div>
         </div>
       </section>
@@ -287,7 +321,9 @@
           <div class="icon-and-info">
             <img src="../images/cuisine-icon.png" alt="cuisine-icon" />
             <div>
-              <p data-i18n="about.features.multiCuisine" class="info-name">Multi Cuisine</p>
+              <p data-i18n="about.features.multiCuisine" class="info-name">
+                Multi Cuisine
+              </p>
               <p data-i18n="about.features.text" class="info-description">
                 In the new era of technology we look in the future with
                 certainty life.
@@ -297,7 +333,9 @@
           <div class="icon-and-info">
             <img src="../images/webpage-icon.png" alt="webpage-icon" />
             <div>
-              <p data-i18n="about.features.easyToOrder" class="info-name">Easy To Order</p>
+              <p data-i18n="about.features.easyToOrder" class="info-name">
+                Easy To Order
+              </p>
               <p data-i18n="about.features.text" class="info-description">
                 In the new era of technology we look in the future with
                 certainty life.
@@ -307,7 +345,9 @@
           <div class="icon-and-info">
             <img src="../images/clock-icon.png" alt="clock-icon" />
             <div>
-              <p data-i18n="about.features.fastDelivery" class="info-name">Fast Delivery</p>
+              <p data-i18n="about.features.fastDelivery" class="info-name">
+                Fast Delivery
+              </p>
               <p data-i18n="about.features.text" class="info-description">
                 In the new era of technology we look in the future with
                 certainty life.
@@ -320,7 +360,9 @@
       <section class="guest-section">
         <div class="guest container">
           <div class="guest-information">
-            <h1 data-i18n="about.stats.title">A little information for our valuable guest</h1>
+            <h1 data-i18n="about.stats.title">
+              A little information for our valuable guest
+            </h1>
             <p data-i18n="common.story.p2" class="guest-info">
               At place, we believe that dining is not just about food, but also
               about the overall experience. Our staff, renowned for their warmth
@@ -330,7 +372,9 @@
             <div class="info-grid">
               <div>
                 <p class="info-number">3</p>
-                <p data-i18n="about.stats.locations" class="info-text">Locations</p>
+                <p data-i18n="about.stats.locations" class="info-text">
+                  Locations
+                </p>
               </div>
               <div>
                 <p class="info-number">1995</p>
@@ -338,11 +382,15 @@
               </div>
               <div>
                 <p class="info-number">65+</p>
-                <p data-i18n="about.stats.staff" class="info-text">Staff Members</p>
+                <p data-i18n="about.stats.staff" class="info-text">
+                  Staff Members
+                </p>
               </div>
               <div>
                 <p class="info-number">100%</p>
-                <p data-i18n="about.stats.customers" class="info-text">Satisfied Customers</p>
+                <p data-i18n="about.stats.customers" class="info-text">
+                  Satisfied Customers
+                </p>
               </div>
             </div>
           </div>
@@ -393,25 +441,61 @@
           <section>
             <h3 data-i18n="common.nav.pages">Pages</h3>
             <ul>
-              <li><a data-i18n="common.nav.home" href="../index.html">Home</a></li>
-              <li><a data-i18n="common.nav.about" href="../pages/about.html">About</a></li>
-              <li><a data-i18n="common.nav.menu" href="../pages/menu.html">Menu</a></li>
+              <li>
+                <a data-i18n="common.nav.home" href="../index.html">Home</a>
+              </li>
+              <li>
+                <a data-i18n="common.nav.about" href="../pages/about.html"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a data-i18n="common.nav.menu" href="../pages/menu.html"
+                  >Menu</a
+                >
+              </li>
               <li><a data-i18n="common.footer.pricing" href="#">Pricing</a></li>
-              <li><a data-i18n="common.footer.blog" href="../pages/blog.html">Blog</a></li>
-              <li><a data-i18n="common.nav.contact" href="../pages/contact.html">Contact</a></li>
-              <li><a data-i18n="common.footer.delivery" href="#">Delivery</a></li>
+              <li>
+                <a data-i18n="common.footer.blog" href="../pages/blog.html"
+                  >Blog</a
+                >
+              </li>
+              <li>
+                <a data-i18n="common.nav.contact" href="../pages/contact.html"
+                  >Contact</a
+                >
+              </li>
+              <li>
+                <a data-i18n="common.footer.delivery" href="#">Delivery</a>
+              </li>
             </ul>
           </section>
           <section>
             <h3 data-i18n="common.footer.utilityPages">Utility Pages</h3>
             <ul>
-              <li><a data-i18n="common.footer.startHere" href="#">Start Here</a></li>
-              <li><a data-i18n="common.footer.styleguide" href="#">Styleguide</a></li>
-              <li><a data-i18n="common.footer.passwordProtected" href="#">Password Protected</a></li>
-              <li><a data-i18n="common.footer.notFound" href="#">404 Not Found</a></li>
-              <li><a data-i18n="common.footer.licenses" href="#">Licenses</a></li>
-              <li><a data-i18n="common.footer.changelog" href="#">Changelog</a></li>
-              <li><a data-i18n="common.footer.viewMore" href="#">View More</a></li>
+              <li>
+                <a data-i18n="common.footer.startHere" href="#">Start Here</a>
+              </li>
+              <li>
+                <a data-i18n="common.footer.styleguide" href="#">Styleguide</a>
+              </li>
+              <li>
+                <a data-i18n="common.footer.passwordProtected" href="#"
+                  >Password Protected</a
+                >
+              </li>
+              <li>
+                <a data-i18n="common.footer.notFound" href="#">404 Not Found</a>
+              </li>
+              <li>
+                <a data-i18n="common.footer.licenses" href="#">Licenses</a>
+              </li>
+              <li>
+                <a data-i18n="common.footer.changelog" href="#">Changelog</a>
+              </li>
+              <li>
+                <a data-i18n="common.footer.viewMore" href="#">View More</a>
+              </li>
             </ul>
           </section>
         </nav>
@@ -434,7 +518,9 @@
         </section>
       </div>
       <div class="footer-bottom">
-        <p data-i18n="common.footer.copyright">&copy; 2026 Lana Shotashvili. All rights reserved.</p>
+        <p data-i18n="common.footer.copyright">
+          &copy; 2026 Lana Shotashvili. All rights reserved.
+        </p>
       </div>
     </footer>
     <!-- Cookie Notification Banner -->
@@ -443,8 +529,12 @@
         We use cookies to improve your experience. By clicking "Accept", you
         agree to our storage of cookies.
       </p>
-      <button data-i18n="common.cookie.accept" id="accept-cookies">Accept</button>
-      <button data-i18n="common.cookie.reject" id="reject-cookies">Reject</button>
+      <button data-i18n="common.cookie.accept" id="accept-cookies">
+        Accept
+      </button>
+      <button data-i18n="common.cookie.reject" id="reject-cookies">
+        Reject
+      </button>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/i18next@23.16.8/dist/umd/i18next.min.js"></script>
